@@ -1,4 +1,4 @@
-# Inverse Bone Remodelling with Reinforcement Learning
+# Inverse Bone Remodelling with RL
 
 Welcome to the wiki for the **Inverse-Bone-Remodeling-RL** project! This repository implements a Reinforcement Learning framework to solve the inverse bone remodelling problem using Proximal Policy Optimisation (PPO).
 
