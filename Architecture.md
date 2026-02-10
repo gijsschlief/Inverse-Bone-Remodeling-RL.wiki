@@ -1,5 +1,3 @@
-## Core Modules
-
 ### 1. Forward Model (`forward_model/`)
 *The physical engine of the framework.*
 * **Purpose:** Simulates bone remodelling via Finite Element Analysis (FEA) using FEniCS.
@@ -57,7 +55,7 @@
 
 ---
 
-## Technical Summary
+### Technical Summary
 
 | Module | Primary Technology | Input | Output |
 | :--- | :--- | :--- | :--- |
