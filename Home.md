@@ -2,17 +2,14 @@
 
 Welcome to the wiki for the **Inverse-Bone-Remodeling-RL** project! This repository implements a Reinforcement Learning framework to solve the inverse bone remodelling problem using Proximal Policy Optimisation (PPO).
 
-## 🎓 Project Overview
+## Project Overview
 
 **Author:** Gijs Schlief
 
 This project tackles the inverse bone remodelling problem: given an observed bone morphology, determine the mechanical loading conditions that produced it. While the forward problem predicts bone density changes from known loads, this framework uses RL to identify unknown mechanical loading from bone structure.
 
-## 🏗️ Architecture (Parser Branch)
+## Architecture
 
-The parser branch contains a completely refactored codebase with improved structure and usability.
-
-### Package Structure
 ```
 bone_remodelling/ 
 ├── main.py # Unified CLI entry point 
@@ -61,11 +58,11 @@ python -m bone_remodelling.main <module> [options]
 
 ## Wiki Pages
 
-    [Home](https://github.com/copilot/c/Home) - This page
-    [CLI Guide](https://github.com/copilot/c/CLI-Guide) - Detailed command-line interface documentation
-    [Architecture](https://github.com/copilot/c/Architecture) - System architecture and module details
-    [Configuration](https://github.com/copilot/c/Configuration) - Configuration parameters explained
-    [Results](https://github.com/copilot/c/Results) - Key findings and performance comparisons
+    [Home](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - This page
+    [CLI Guide](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Detailed command-line interface documentation
+    [Architecture](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - System architecture and module details
+    [Configuration](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Configuration parameters explained
+    [Results](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Key findings and performance comparisons
 
 ## External Resources
 
