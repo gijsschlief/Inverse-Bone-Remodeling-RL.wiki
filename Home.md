@@ -57,12 +57,11 @@ python -m bone_remodelling.main <module> [options]
     evaluate_all - Evaluate all models
 
 ## Wiki Pages
-
-    [Home](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - This page
-    [CLI Guide](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Detailed command-line interface documentation
-    [Architecture](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - System architecture and module details
-    [Configuration](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Configuration parameters explained
-    [Results](https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL/wiki) - Key findings and performance comparisons
+* [[Home]] - This page
+* [[CLI Guide]] - Detailed command-line interface documentation
+* [[Architecture]] - System architecture and module details
+* [[Configuration]] - Configuration parameters explained
+* [[Results]] - Key findings and performance comparisons
 
 ## External Resources
 
