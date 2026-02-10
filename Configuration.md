@@ -5,8 +5,10 @@ Defined in `ConfigurationParameters`. These set the physical boundaries of the p
 
 | Parameter | Default | Units | Description |
 |:---|:---:|:---:|:---|
-| `force_top_resolution` | `10` | - | Number of discrete load points on the superior edge. |
+| `force_top_resolution` | `10` | - | Resolution of the force profile along the top edge. |
+| `force_side_resolution` | `10` | - | Resolution of the force profile along the side edges. |
 | `mesh_top_resolution` | `10` | elements | FEM mesh density (Horizontal). |
+| `mesh_side_resolution` | `10` | elements | FEM mesh density (Vertical). |
 | `min_density` | `0.01` | $g/cm^3$ | Lower bound for bone density (prevents numerical singularity). |
 | `max_density` | `1.74` | $g/cm^3$ | Upper cortical bone density limit. |
 | `output_dir` | `"data"` | path | Root directory for logs, models, and datasets. |
