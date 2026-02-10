@@ -1,4 +1,3 @@
-# CLI Guide
 ### 1. Forward Model Animation
 
 Create visualisations of the bone remodelling process.
