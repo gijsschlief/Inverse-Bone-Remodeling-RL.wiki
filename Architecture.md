@@ -4,7 +4,7 @@
 
 ### 1. Forward Model (`forward_model/`)
 *The physical engine of the framework.*
-* **Purpose:** Simulates bone remodeling via Finite Element Analysis (FEA) using FEniCS.
+* **Purpose:** Simulates bone remodelling via Finite Element Analysis (FEA) using FEniCS.
 * **Scientific Basis:** Weinans et al. (1992) theory (Poisson's ratio: 0.3, Modulus scaling: 3790, Exponent: 3.0).
 * **Input:** Multi-axial force profiles (Load Form Builder).
 * **Output:** Steady-state bone density fields ($N \times N$ arrays).
@@ -17,13 +17,13 @@
 * **Purpose:** Large-scale dataset generation for surrogate and inverse model training.
 * **Data Strategy:** * **Merger:** High-variance force combinations for broad surrogate generalization.
     * **Triangular:** Targeted distributions for baseline inverse testing.
-* **Format:** Optimized `.jsonl` streaming for high-throughput I/O.
+* **Format:** Optimised `.jsonl` streaming for high-throughput I/O.
 * **Key Files:** `generator.py` (orchestrator), `triangular_profiles.py`.
 
 ---
 
 ### 3. Surrogate Model (`surrogate_model/`)
-*The high-speed emulator for RL optimization.*
+*The high-speed emulator for RL optimisation.*
 * **Purpose:** A neural network approximation to bypass expensive FEniCS computations.
 * **Performance:** Accelerates inference from ~seconds per simulation to ~milliseconds (approx. 1000x speedup).
 * **Architecture:** Fully connected Deep Neural Network (MLP) mapping force vectors to density fields.
@@ -35,13 +35,13 @@
 *The supervised learning baseline.*
 * **Purpose:** Direct mapping from morphology (density) back to the loading environment (force).
 * **Role:** Serves as a performance baseline for the RL agent.
-* **Constraint:** Explicitly addresses the "ill-posed" nature of bone remodeling (non-unique solutions).
+* **Constraint:** Explicitly addresses the "ill-posed" nature of bone remodelling (non-unique solutions).
 * **Key Files:** `train_inverse.py`, `evaluate_inverse.py`.
 
 ---
 
 ### 5. RL Model (`rl_model/`)
-*The optimization agent solving the inverse problem.*
+*The optimisation agent solving the inverse problem.*
 * **Purpose:** A PPO-driven agent that "discovers" force profiles to match target bone morphologies.
 * **Agent Logic:** * **Algorithm:** Proximal Policy Optimization (PPO).
     * **Action Space:** Continuous adjustments to force peak, location, and magnitude.
@@ -50,11 +50,11 @@
 
 ---
 
-### 6. Analysis & Visualization (`analysis/`)
+### 6. Analysis (`analysis/`)
 *The metrics and publication-ready output engine.*
 * **Purpose:** Quantitative evaluation and figure generation.
 * **Capabilities:** Parameter sweeps, convergence plots, and diversity metrics.
-* **Visualization:** Matplotlib-based force profile overlays and density animations.
+* **Visualisation:** Matplotlib-based analysis figures.
 * **Key Files:** `cli.py` (central dispatch), `plotting_utils.py`.
 
 ---
@@ -67,4 +67,4 @@
 | **Data** | Multiprocessing | Parameters | `.jsonl` Dataset |
 | **Surrogate** | PyTorch (MLP) | Forces | Predicted Density |
 | **Inverse** | PyTorch (CNN/MLP) | Density | Predicted Forces |
-| **RL** | Stable Baselines3 | Target Density | Optimized Forces |
+| **RL** | Stable Baselines3 | Target Density | Predicted Forces |
