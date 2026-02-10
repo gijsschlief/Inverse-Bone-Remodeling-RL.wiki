@@ -35,22 +35,22 @@ poetry install
 ```
 
 After installation, the different modules can be accessed with:
-```
+```bash
 python -m bone_remodelling.main <module> [options]
 ```
 Where the list of available modules is:
 
-    animate_forward_model - Create density animations
-    generate_forward_data - Generate training data
-    train_surrogate - Train surrogate models
-    evaluate_surrogate - Evaluate surrogate performance
-    train_inverse - Train baseline inverse models
-    evaluate_inverse - Evaluate inverse models
-    train_rl - Train RL agents
-    evaluate_rl - Evaluate RL agents
-    analysis - Run analysis tools
-    train_all - Train all models in sequence
-    evaluate_all - Evaluate all models
+* `animate_forward_model` - Create density animations  
+* `generate_forward_data` - Generate training data  
+* `train_surrogate` - Train surrogate models  
+* `evaluate_surrogate` - Evaluate surrogate performance  
+* `train_inverse` - Train baseline inverse models  
+* `evaluate_inverse` - Evaluate inverse models  
+* `train_rl` - Train RL agents  
+* `evaluate_rl` - Evaluate RL agents  
+* `analysis` - Run analysis tools  
+* `train_all` - Train all models in sequence  
+* `evaluate_all` - Evaluate all models  
 
 ## Wiki Pages
 * [[Home]] - This page
@@ -60,9 +60,8 @@ Where the list of available modules is:
 * [[Results]] - Key findings and performance comparisons
 
 ## External Resources
-
-    [Original Paper by Weinans et al. 1992](https://pubmed.ncbi.nlm.nih.gov/1429895/)
-    [Bansod's Bone Remodelling Implementation](https://github.com/YDBansod/Bone_Remodelling)
+* [Original Paper by Weinans et al. 1992](https://pubmed.ncbi.nlm.nih.gov/1429895/)
+* [Bansod's Bone Remodelling Implementation](https://github.com/YDBansod/Bone_Remodelling)
 
 ## Contact
 For questions or collaboration, please open an issue.
