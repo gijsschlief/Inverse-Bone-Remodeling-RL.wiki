@@ -57,7 +57,6 @@ Where the list of available modules is:
 * [[CLI Guide]] - Detailed command-line interface documentation
 * [[Architecture]] - System architecture and module details
 * [[Configuration]] - Configuration parameters explained
-* [[Results]] - Key findings and performance comparisons
 
 ## External Resources
 * [Original Paper by Weinans et al. 1992](https://pubmed.ncbi.nlm.nih.gov/1429895/)
