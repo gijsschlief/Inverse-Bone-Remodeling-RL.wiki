@@ -1,5 +1,3 @@
-# System Architecture
-
 ## Core Modules
 
 ### 1. Forward Model (`forward_model/`)
