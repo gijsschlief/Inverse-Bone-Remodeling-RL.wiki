@@ -24,8 +24,7 @@ bone_remodelling/
 
 
 ## Quick Start
-
-### Installation (Linux/WSL2)
+Installation should be done using Linux/WSL2 or in a Docker container. The procedure is:
 
 ```bash
 git clone https://github.com/gijsschlief/Inverse-Bone-Remodeling-RL.git
@@ -35,14 +34,11 @@ pip install poetry
 poetry install
 ```
 
-### Using the CLI
-
-The parser branch provides a unified command-line interface:
-bash
-
+After installation, the different modules can be accessed with:
+```
 python -m bone_remodelling.main <module> [options]
-
-### Available modules:
+```
+Where the list of available modules is:
 
     animate_forward_model - Create density animations
     generate_forward_data - Generate training data
